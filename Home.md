@@ -22,7 +22,6 @@ The approach employs a step-by-step process using GPT-4o for high precision and 
 ## Evaluation
 The system was evaluated using 12 different use cases with increasing complexity (where *n* is the number of types to be recognized, from n=1 to n=12). Each use case was processed five times to ensure statistical comparability. Key evaluation points include:
 
-![Evaluation](Images/Evaluation.png)
 ![Evaluation](https://raw.githubusercontent.com/Runze-Z/SHACL-Generator/main/Images/Evaluation.png)
 
 - Average Initial Accuracy (x1): 93.8%
@@ -77,7 +76,7 @@ python shacl_generator.py
 4. The application’s graphical user interface (GUI) will open.
 
 ### Operating the GUI
-![GUI](Images/GUI_1.jpeg)
+![GUI_1](https://raw.githubusercontent.com/Runze-Z/SHACL-Generator/main/Images/GUI_1.jpeg)
 
 Step 1: Entity Extraction
 
