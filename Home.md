@@ -86,7 +86,7 @@ The main window displays a multi-line text box labeled "Input:" pre-filled with 
 - Action:
 Click the "Next" button. The application constructs a prompt and calls the OpenAI API to extract relevant entities (such as Person, Organization, Car) and their descriptions, which are then displayed on the screen.
 
-![GUI](Images/GUI_2.jpeg)
+![GUI_2](https://raw.githubusercontent.com/Runze-Z/SHACL-Generator/main/Images/GUI_2.jpeg)
 
 Step 2: Property Extraction
 
@@ -95,7 +95,7 @@ The entity extraction results are displayed in the interface.
 - Action:
 Click the "Next Step" button. The system builds a new prompt to extract properties and relationships for each entity, then displays the output in a format similar to Schema.org descriptions.
 
-![GUI](Images/GUI_3.jpeg)
+![GUI_3](https://raw.githubusercontent.com/Runze-Z/SHACL-Generator/main/Images/GUI_3.jpeg)
 
 Step 3: SHACL Document Generation
 
@@ -117,4 +117,4 @@ Use the "Back" button to return to the previous screen and modify your input if 
 - Close:
 Click "Close" to exit the program when finished.
 
-![GUI](Images/GUI_4.jpeg)
+![GUI_4](https://raw.githubusercontent.com/Runze-Z/SHACL-Generator/main/Images/GUI_4.jpeg)
