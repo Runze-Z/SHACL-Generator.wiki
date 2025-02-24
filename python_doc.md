@@ -23,4 +23,11 @@ The dual-layer validation pipeline combines syntactic and semantic checks:
 - Semantic Verification: Leverages rdflib.Graph for RDF parsing and pyshacl.validate() for SHACL rule enforcement
 - Autocorrect Mechanism: Generates baseline SHACL templates through auto_correct_shacl() when validation fails, maintaining minimum functional constraints like sh:minCount
 
+## User Interface Dynamics
+
+The Tkinter-based GUI implements responsive design principles:
+
+- Multi-stage Navigation: Uses current_step state tracking to manage transitions between input, entity selection, and SHACL generation interfaces
+- Contextual Feedback: The "Give Feedback" button activates a dialog (simpledialog.askstring()) for iterative prompt refinement, creating closed-loop optimization
+- Content Management: Implements dynamic widget handling through clear_window() to ensure clean state transitions between processing phases
 
