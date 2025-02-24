@@ -1,0 +1,5 @@
+Smarter Constraint Detection
+The current system does a decent job translating simple requirements like "employees need names" into SHACL properties, but it struggles with nuanced rules. For example, if a user writes, "Managers must be at least 30 years old," the tool should automatically generate sh:minInclusive 30 instead of just tagging the field as xsd:integer. To achieve this, we’ll need to enhance the pattern-matching logic (those re.findall calls in the code) and teach the system to infer constraint types based on context clues. 
+
+Interactive Error Fixing
+Right now, the "Give Feedback" button lets users retry with new text, but it’s pretty basic. Let’s make it smarter. When validation fails (like when validate_shacl spots missing sh:datatype), the GUI could highlight the problematic line in red and suggest fixes: “Looks like you’re missing a data type for ‘BirthDate.’ Choose one: [Date] [Text] [Custom]”. 
